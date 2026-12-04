@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Variant 3: the router is a scorned partner. It caught the user cheating with the cafe WiFi, so it dropped the call on purpose. Pure stdlib, deterministic, offline."""
+"""Variant 3: the router is a scorned partner; it caught the user
+cheating with the cafe WiFi and dropped the call on purpose."""
 
 import os
 import sys
